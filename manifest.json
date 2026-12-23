@@ -1,0 +1,12 @@
+{
+  "display_name": "Fair Dice",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "You",
+  "version": "0.1.0",
+  "homePage": "",
+  "generate_interceptor": "fairDiceInterceptor"
+}

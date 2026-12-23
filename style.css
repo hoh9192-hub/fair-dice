@@ -1,0 +1,3 @@
+#chat .mes.fairdice-hidden { display: none; }
+#fd_log, #fd_out { max-height: 200px; overflow: auto; font-size: 0.85em; }
+#fd_out { white-space: pre-wrap; }
